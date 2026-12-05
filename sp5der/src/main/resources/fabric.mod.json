@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "sp5der",
+  "version": "${version}",
+  "name": "Sp5der Click GUI",
+  "description": "A Sp5der themed client-side click GUI shell.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.sp5der.client.Sp5derClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
